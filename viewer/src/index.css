@@ -1,0 +1,50 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: #1a1a1a;
+  background: #fafafa;
+  line-height: 1.5;
+}
+.page { max-width: 1100px; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+h2 { font-size: 1.15rem; margin-top: 2.5rem; border-bottom: 1px solid #ddd; padding-bottom: 0.4rem; }
+.note { color: #666; font-style: italic; margin-top: 0; }
+.error { color: #b00020; }
+
+.downloads { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 0.75rem; }
+.downloads a {
+  font-size: 0.85rem;
+  text-decoration: none;
+  color: #1a1a1a;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 0.35rem 0.75rem;
+  background: #fff;
+}
+.downloads a:hover { border-color: #888; }
+
+table { width: 100%; border-collapse: collapse; font-size: 0.85rem; background: #fff; }
+th, td { text-align: left; padding: 0.5rem 0.6rem; border-bottom: 1px solid #eee; vertical-align: top; }
+th { background: #f0f0f0; font-weight: 600; white-space: nowrap; }
+.mono { font-family: ui-monospace, Menlo, monospace; white-space: nowrap; }
+.evidence { color: #555; }
+
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 0.1rem 0.5rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.activity-high { background: #d7f0d7; }
+.activity-moderate { background: #fdf3d0; }
+.activity-low { background: #fbe3d4; }
+.activity-inactive { background: #eee; color: #777; }
+.rec-default { background: #d8e6fb; }
+.rec-team_specific { background: #e8ddf5; }
+.rec-needs_review { background: #fbe3d4; }
+
+.norms { background: #fff; border: 1px solid #e5e5e5; border-radius: 8px; padding: 1rem 1.5rem; font-size: 0.92rem; }
+.norms h1 { font-size: 1.25rem; }
+.norms h2 { font-size: 1.05rem; border: none; margin-top: 1.25rem; }

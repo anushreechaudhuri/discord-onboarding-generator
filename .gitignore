@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+node_modules/
+viewer/dist/
+out/
+viewer/public/data/
+*.pyc
+.DS_Store

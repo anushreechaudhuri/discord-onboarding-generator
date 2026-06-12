@@ -1,0 +1,141 @@
+{
+  "workspace": "mapping-ai",
+  "generated_note": "This is a draft channels manifest inferred from observed workspace activity (posters only, not full membership or readers) and should be reviewed and edited by a human before use.",
+  "entries": [
+    {
+      "name": "admin-coalition",
+      "category": "Admin",
+      "purpose": "Apparently intended for posting upcoming meetings, but has almost no activity.",
+      "activity": "inactive",
+      "recommendation": "needs_review",
+      "evidence": "Single message from one author stating it is a place to post meetings; no follow-up activity, so actual use is unclear.",
+      "confidence": "low"
+    },
+    {
+      "name": "admin-deployment",
+      "category": "Admin",
+      "purpose": "Core team coordination on launch/deployment strategy, research insights, and visualizations for the map.",
+      "activity": "high",
+      "recommendation": "team_specific",
+      "evidence": "76 messages from ~4 recurring authors covering deployment docs, insight pages, and feedback; appears to be an internal admin working channel.",
+      "confidence": "high"
+    },
+    {
+      "name": "admin-feedback",
+      "category": "Admin",
+      "purpose": "Tracking external feedback, inbound contacts, and outreach/funder follow-ups among the core team.",
+      "activity": "moderate",
+      "recommendation": "team_specific",
+      "evidence": "17 messages from ~4 authors about responding to contacts, grant applications, and site feedback; internal operational tone.",
+      "confidence": "high"
+    },
+    {
+      "name": "admin-general",
+      "category": "Admin",
+      "purpose": "Main internal coordination channel for the core team: planning, capacity, launch timing, and partner correspondence.",
+      "activity": "high",
+      "recommendation": "team_specific",
+      "evidence": "63 messages from up to 9 authors spanning action items, launch planning, and drafted partner emails; clearly an admin/leadership space.",
+      "confidence": "high"
+    },
+    {
+      "name": "admin-news",
+      "category": "Admin",
+      "purpose": "Sharing relevant external articles, similar maps, and policy resources to track for the project.",
+      "activity": "low",
+      "recommendation": "team_specific",
+      "evidence": "14 link-sharing messages from ~4 authors pointing to adjacent tools and news; appears to be an internal scanning channel.",
+      "confidence": "medium"
+    },
+    {
+      "name": "admin-reading",
+      "category": "Admin",
+      "purpose": "Curating a shared reading list and reading schedule to build the team's policy/conviction base.",
+      "activity": "low",
+      "recommendation": "team_specific",
+      "evidence": "12 messages from 3 authors describing a reading calendar and sharing syllabi/atlases; framed as internal deep-dive prep.",
+      "confidence": "medium"
+    },
+    {
+      "name": "admin-socials",
+      "category": "Admin",
+      "purpose": "Planning social media presence and outreach blitz for the project launch.",
+      "activity": "low",
+      "recommendation": "team_specific",
+      "evidence": "4 messages from 2 authors about setting up Bluesky/Twitter accounts and engagement tactics; narrow internal scope.",
+      "confidence": "medium"
+    },
+    {
+      "name": "admin-tech",
+      "category": "Admin",
+      "purpose": "Engineering coordination: repo/org setup, database migrations, deployment config, and code/data quality.",
+      "activity": "high",
+      "recommendation": "team_specific",
+      "evidence": "66 messages from ~4 authors covering GitHub org, Cloudflare, DB schema, and data checks; technical contributor channel.",
+      "confidence": "high"
+    },
+    {
+      "name": "meet",
+      "category": "Admin",
+      "purpose": "Unclear; no observed activity.",
+      "activity": "inactive",
+      "recommendation": "needs_review",
+      "evidence": "No messages recorded, so purpose cannot be inferred from activity.",
+      "confidence": "low"
+    },
+    {
+      "name": "community-chat",
+      "category": "Community",
+      "purpose": "Presumably general community chat, but no activity observed.",
+      "activity": "inactive",
+      "recommendation": "needs_review",
+      "evidence": "No messages recorded; name suggests a general community space but actual use is unverified.",
+      "confidence": "low"
+    },
+    {
+      "name": "community-updates",
+      "category": "Community",
+      "purpose": "Announcement-only channel for official team updates on workshops, releases, and milestones.",
+      "activity": "low",
+      "recommendation": "default",
+      "evidence": "3 messages from a single team author with a stated announcement-only topic; suitable broadcast channel for newcomers to follow.",
+      "confidence": "high"
+    },
+    {
+      "name": "discussion",
+      "category": "Community",
+      "purpose": "Open community discussion of AI policy, the map, and collaboration with people running adjacent projects.",
+      "activity": "moderate",
+      "recommendation": "default",
+      "evidence": "12 messages from 7 authors including launch announcements, research-question attempts, and external collaboration offers; public-facing topic.",
+      "confidence": "high"
+    },
+    {
+      "name": "introductions",
+      "category": "Community",
+      "purpose": "Newcomers introduce themselves and their backgrounds and interests in the project.",
+      "activity": "moderate",
+      "recommendation": "default",
+      "evidence": "19 messages from 15 authors with a pinned welcome prompt and many distinct self-introductions; clearly an onboarding channel.",
+      "confidence": "high"
+    },
+    {
+      "name": "off-topic",
+      "category": "Community",
+      "purpose": "Casual non-core conversation per its topic, though no activity has been observed yet.",
+      "activity": "inactive",
+      "recommendation": "default",
+      "evidence": "No messages recorded, but the stated topic indicates a standard general/social channel commonly defaulted for members.",
+      "confidence": "medium"
+    },
+    {
+      "name": "rules",
+      "category": "Community",
+      "purpose": "Read-only channel with the community welcome and rules.",
+      "activity": "inactive",
+      "recommendation": "default",
+      "evidence": "2 messages from one author with a pinned welcome/rules post; reference channel appropriate for all members.",
+      "confidence": "high"
+    }
+  ]
+}
